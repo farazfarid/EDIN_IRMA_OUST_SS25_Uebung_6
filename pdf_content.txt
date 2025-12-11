@@ -1,0 +1,59 @@
+--- START OF PDF 6 TEXT ---
+Page 1
+Operative Unternehmenssteuerung SS 2025 Übung 6: Verrechnungspreissysteme Seite 1 von 2 
+Operative Unternehmenssteuerung – SS 2025 
+Übung 6: Verrechnungspreissysteme als Informations- und Steuerungsinstrument 
+Aufgabe 9: Marktorientierte Verrechnungspreise 
+Die divisional organisierte Controlling AG besteht aus den beiden Bereichen L und A. Für ein 
+Produkt, das von der Controlling AG hergestellt wird, fertigt die Lieferdivision L ein notwendiges 
+Vorprodukt. Die  Division  A  verarbeitet  dieses  Vorprodukt  zum  Endprodukt.  Beide  Divisionen 
+werden jeweils als Profit-Center geführt. 
+Die variablen  Kosten  werden  für  das  Vorprodukt  der  Division  L  mit  240  €/ME  und  für  das 
+Endprodukt der  Division  A  (ohne  die  variablen  Kosten  des  Vorproduktes)  mit  300  €/ME 
+veranschlagt. Für  die  fixen  Kosten  der  Division A  ist  ein  Wert  von  60.000  €  und  für  die  der 
+Division L ein Wert  von 20.000 €  vorgesehen. Division A kann  ihre gesamte Kapazität durch 
+Lieferung an  den  externen Markt  auslasten. Der geschätzte Verkaufspreis des  Endproduktes 
+beträgt 600 €/ME. Sowohl das Vorprodukt als auch das Endprodukt können auf dem externen 
+Markt veräußert werden. 
+a) Division A ist in der Lage, das Vorprodukt auch auf dem externen Beschaffungsmarkt zu
+einem Preis von 450 €/ME zu beziehen. Division L kann darüber hinaus ihr e gesamte
+Kapazität durch Belieferung des externen Marktes zu einem Preis von 400 €/ME auslasten.
+Vom Management der Controlling AG wird dieser Preis auch als interner
+Verrechnungspreis festgelegt.
+Sind die auf Basis dieses Verrechnungspreises getroffenen dezentralen Entscheidungen
+aus Sicht des Gesamtunternehmens optimal?  Begründen Sie Ihre Antwort, indem Sie die
+Stück-Deckungsbeiträge der Divisionen L und A sowie den Stück -Deckungsbeitrag des
+Gesamtunternehmens berechnen.
+b) Nun sei unterstellt, dass die Division L aufgrund begrenzter Kapazität maximal  1.000
+Einheiten des Vorproduktes pro Monat herstellen kann und dass derzeit 800 Einheiten zu
+einem Preis von 400 €/Stück auf dem externen Markt verkauft werden können. Division A
+besitzt keinen Zugang zum externen Beschaffungsmarkt.
+Wie viele Einheiten wird Division L der Division A liefern? Welches ist die Unter -, welches
+die Obergrenze eines Verrechnungspreises, der der Koordinationsfunktion gerecht wird?
+Berechnen Sie die Divisionsgewinne und den Gesamtge winn der Controlling AG jeweils im
+Falle eines Verrechnungspreises, der der Obergrenze entspricht, sowie im Falle eines
+Verrechnungspreises, der der Untergrenze entspricht.
+--------------------
+Page 2
+Operative Unternehmenssteuerung SS 2025 Übung 6: Verrechnungspreissysteme Seite 2 von 2 
+Aufgabe 10: Kostenorientierte Verrechnungspreise 
+In einem Unternehmen existieren zwei dezentrale Bereiche, wobei Bereich A ein Zwischenpro-
+dukt herstellt , da s vo n Berei ch B z u eine m Endproduk t weiterverarbeite t wird . Berei ch B 
+verarbeitet jeweils eine Einheit des Zwischenproduktes zu einem Endprodukt. Einen Markt für 
+dieses Zwischenprodukt gibt es nicht. 
+Das Unternehmen besitzt auf dem Endproduktmarkt eine Monopolstellung. Als Ergebnis einer 
+Marktstudie wurde daher folgende Preis-Absatz-Funktion (p(x) in €/ME) ermittelt: 
+p(x) = 128 - 
+x2
+2
+In den beiden Unternehmensbereichen konnte n folgende Kostenfunktionen für die 
+Verarbeitungskosten (in €) bestimmt werden: 
+KA(x) = 85 + 6x2 KB(x) = 167 + 2x 
+a) Ermitteln Sie den optimalen Verrechnungspreis für Bereich A. Können die Entscheidungen
+der Bereichsmanager durch den Einsatz des grenzkostenorientierten Verrechnungspreises
+koordiniert werden?
+Ermitteln Sie die Bereichserfolge und den Gesamtunternehmenserfolg.
+b) Wie hoch sind die dualen Verrechnungspreise, mit denen die gewinnoptimale Menge
+erreicht wird? Ermitteln Sie die Bereichserfolge und den Gesamtunternehmenserfolg.
+--------------------
+--- END OF PDF 6 TEXT ---
